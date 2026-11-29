@@ -1,0 +1,1 @@
+Coming soon, AllWinner A733 distro's compatible with EDK2.
